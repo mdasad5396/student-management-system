@@ -17,7 +17,7 @@ This project demonstrates core backend concepts such as **CRUD operations**, **p
 
 | Technology | Purpose |
 |-------------|----------|
-| **Java 17+** | Programming Language |
+| **Java 21** | Programming Language |
 | **Spring Boot 3.5.7** | Backend Framework |
 | **Spring Data JPA (Hibernate)** | ORM & Database Interaction |
 | **H2 Database** | In-memory Database for Testing |
